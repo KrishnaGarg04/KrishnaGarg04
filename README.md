@@ -111,6 +111,18 @@
 
 <br/>
 
+<img src="assets/s-opensource.svg" width="100%" alt="Open source"/>
+
+**🤗 Hugging Face Diffusers** · [merged PR #15663](https://github.com/huggingface/diffusers/pull/15663) · *Dec 2026* &nbsp; <a href="https://github.com/huggingface/diffusers/pull/15663"><img src="https://img.shields.io/github/pulls/detail/state/huggingface/diffusers/15663?style=flat-square&label=diffusers%20%2315663" align="center"/></a>
+- Made `CogVideoXPatchEmbed` traceable by **`torch.export`** (part of [#11430](https://github.com/huggingface/diffusers/issues/11430))
+- Added **CogVideoX compile tests** to the library's test suite
+- Next: a similar compile fix for **HiDream**
+
+**📦 likho** · author and maintainer · [PyPI](https://pypi.org/project/likho/) · [live demo](https://huggingface.co/spaces/KrishnaGarg04/likho)
+- Correct Hindi text in AI-generated images (see Featured work above): v0.1.1 released, with tests and CI
+
+<br/>
+
 <img src="assets/s-toolbox.svg" width="100%" alt="Toolbox"/>
 
 <p align="center">
@@ -145,6 +157,7 @@
 |---|---|
 | 🏆 | National finalist, **Economic Times GenAI Hackathon**, top 28 of **60,000+ teams** |
 | 🥇 | **Winner**, Smart SNU Hackathon, Shiv Nadar University |
+| 🤗 | Merged contribution to **Hugging Face Diffusers** ([PR #15663](https://github.com/huggingface/diffusers/pull/15663)) |
 | 📦 | Published **[likho](https://github.com/KrishnaGarg04/likho)** on PyPI, with a [live demo](https://huggingface.co/spaces/KrishnaGarg04/likho) on Hugging Face Spaces |
 | 🥈 | Finalist, Health-Tech & AI Hackathon, **IIT-BHU** (Spirit '25) |
 | 🇮🇳 | Selected for **Smart India Hackathon** 2024 & 2025 (via GDSC SNU) |
