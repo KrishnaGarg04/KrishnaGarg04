@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/KrishnaGarg04">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=534AB7&center=true&vCenter=true&width=620&lines=I+build+AI+systems+that+see%2C+edit+and+generate.;Diffusion+%C2%B7+LoRA+%C2%B7+StyleGAN3+%C2%B7+CLIP+%C2%B7+YOLOv8;B.Tech+CSE+%40+Shiv+Nadar+University" alt="Typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=534AB7&center=true&vCenter=true&width=620&lines=I+build+AI+systems+that+see%2C+edit+and+generate.;Building+likho%3A+correct+Hindi+text+in+AI+images;Diffusion+%C2%B7+LoRA+%C2%B7+StyleGAN3+%C2%B7+CLIP+%C2%B7+YOLOv8;B.Tech+CSE+%40+Shiv+Nadar+University" alt="Typing intro"/>
   </a>
 </p>
 
@@ -20,9 +20,10 @@
 
 - 🎓 B.Tech CSE student at **Shiv Nadar University**
 - 🧠 I work on **generative models and computer vision** (diffusion + LoRA, StyleGAN3, CLIP, YOLOv8), plus some **distributed systems**
+- 🛠️ Building **[likho](https://github.com/KrishnaGarg04/likho)**, an open-source tool that writes correct Hindi on AI-generated images ([live demo](https://huggingface.co/spaces/KrishnaGarg04/likho) · `pip install likho`)
 - 🏆 **Top 28 of 60,000+ teams**: national finalist, **Economic Times GenAI Hackathon**
 - 🥇 Winner, **Smart SNU Hackathon** · finalist at **IIT-BHU** and **PEC Chandigarh** · **SIH** selectee 2024 & 2025
-- 🔭 Currently exploring: diffusion fine-tuning, intrinsic image decomposition, multimodal (text + audio + image) generation
+- 🔭 Currently exploring: diffusion fine-tuning, intrinsic image decomposition, Indic text rendering in image models, multimodal (text + audio + image) generation
 - 💬 Ask me about: material editing, latent-space tricks, turning a model into a usable app
 
 <br/>
@@ -30,6 +31,23 @@
 <img src="assets/s-work.svg" width="100%" alt="Featured work"/>
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/KrishnaGarg04/likho"><img src="assets/h-likho.svg" width="100%" alt="likho: correct Hindi text in AI-generated images"/></a>
+      <br/>
+      <p>Open image models write Hindi as letter-shaped noise. <b>likho</b> fixes the text <b>after generation</b>: it shapes the Hindi with <b>HarfBuzz</b> (so conjuncts and matras come out right), finds the board with <b>Grounding DINO + SAM</b>, repaints the fake lettering, fits the text to the surface's perspective and lighting, blends it in with <b>SDXL inpainting + ControlNet</b>, and checks the result with <b>OCR</b>.</p>
+      <img src="assets/likho_comparison.jpg" width="100%" alt="SDXL alone vs SDXL + likho on a shop sign and a railway board"/>
+      <p>👉 Works on any image, including photos you already have. <a href="https://huggingface.co/spaces/KrishnaGarg04/likho"><b>Try it in the browser</b></a> or <code>pip install likho</code>. Next up: Telugu, Kannada and Bengali.</p>
+      <p>
+        <a href="https://pypi.org/project/likho/"><img src="https://img.shields.io/pypi/v/likho?style=flat-square&color=F97316&label=PyPI"/></a>
+        <a href="https://huggingface.co/spaces/KrishnaGarg04/likho"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Space-live%20demo-FFD21E?style=flat-square"/></a>
+        <img src="https://img.shields.io/badge/Diffusers-SDXL%20%2B%20ControlNet-534AB7?style=flat-square"/>
+        <img src="https://img.shields.io/badge/Grounding%20DINO%20%2B%20SAM-0C447C?style=flat-square"/>
+        <img src="https://img.shields.io/badge/HarfBuzz-085041?style=flat-square"/>
+        <img src="https://img.shields.io/badge/OCR-444441?style=flat-square"/>
+      </p>
+    </td>
+  </tr>
   <tr>
     <td colspan="2" valign="top">
       <a href="https://github.com/KrishnaGarg04/Intrinsic_Decomposition"><img src="assets/h-material.svg" width="100%" alt="Geometry-Preserving Material Editing"/></a>
@@ -127,6 +145,7 @@
 |---|---|
 | 🏆 | National finalist, **Economic Times GenAI Hackathon**, top 28 of **60,000+ teams** |
 | 🥇 | **Winner**, Smart SNU Hackathon, Shiv Nadar University |
+| 📦 | Published **[likho](https://github.com/KrishnaGarg04/likho)** on PyPI, with a [live demo](https://huggingface.co/spaces/KrishnaGarg04/likho) on Hugging Face Spaces |
 | 🥈 | Finalist, Health-Tech & AI Hackathon, **IIT-BHU** (Spirit '25) |
 | 🇮🇳 | Selected for **Smart India Hackathon** 2024 & 2025 (via GDSC SNU) |
 | 🥈 | Finalist, **Hack2Hatch**, PEC Chandigarh |
